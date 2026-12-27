@@ -58,6 +58,10 @@ Each skill follows the same structure:
 ---
 name: blender-<domain>
 description: This skill should be used when working with Blender <domain>... Triggers on "<keyword1>", "<keyword2>"... If a Blender MCP server is available, prefer using that for direct Blender interaction.
+license: MIT
+compatibility: OpenCode V2, Pi, Claude Code, Codex
+metadata:
+   version: "1.3.0"
 ---
 ```
 
@@ -81,11 +85,45 @@ The `description` field drives skill activation. It must include concrete trigge
 
 ## Git Conventions
 
-Commits use gitmoji + conventional commits format:
+Commits **MUST** use gitmoji + conventional commits format - `{{emoji}} {{conventional-prefix}}: {{short-description}}`
 
-```
-🎉 feat: description
-📝 docs: description
-🐛 fix: description
-♻️ refactor: description
-```
+### Standard types
+
+| Prefix | Role | Emoji | SemVer bump |
+|---|---|---|---|
+| `feat` | New feature | ✨ | MINOR |
+| `fix` | Bug fix | 🐛 | PATCH |
+| `docs` | Documentation-only changes | 📚 / 📝 | none |
+| `style` | Formatting, whitespace, semicolons, with no logic change | 🎨 | none |
+| `refactor` | Restructuring without a new feature or a bug fix | ♻️ | none |
+| `perf` | Performance improvements | ⚡ | none |
+| `test` | Adding or correcting tests | ✅ | none |
+| `build` | Build system, dependencies, tooling | 🏗️ | none |
+| `ci` | CI/CD configuration and scripts | 👷 | none |
+| `chore` | Maintenance that doesn't touch src or tests, such as `.gitignore` | 🧹 | none |
+| `revert` | Reverts a previous commit | ⏪ | none |
+
+### Extended types
+
+| Prefix | Role | Emoji |
+|---|---|---|
+| `ops` | Infrastructure, IaC, deployment, monitoring, backups | 🚀 |
+| `security` | Security fixes | 🔒 |
+| `deps` | Dependency updates | ⬆️ |
+| `config` | Configuration changes | 🔧 |
+| `release` | Version and release changes | 🏷️ |
+| `hotfix` | Critical production fix | 🚑 |
+| `ui` | UI/UX improvements | 💄 |
+| `i18n` | Internationalization | 🌐 |
+| `a11y` | Accessibility | ♿ |
+| `snapshot` | Snapshot updates | 📸 |
+| `experiment` | Experimental changes | 🧪 |
+
+### Special markers
+
+| Marker | Role | Emoji |
+|---|---|---|
+| `!` after type or scope | Breaking change, for example `feat(api)!: remove endpoint` | 💥 |
+| `BREAKING CHANGE:` footer | Breaking change described in the footer | 💥 |
+| `chore: init` | Initial commit | 🎉 |
+| `(scope)` | Optional area of the codebase, for example `fix(parser):` | none |
