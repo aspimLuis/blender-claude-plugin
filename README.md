@@ -1,5 +1,10 @@
 # Blender Skills for AI Coding Agents
 
+> **This is a fork of [ra100/blender-claude-plugin](https://github.com/ra100/blender-claude-plugin).**
+> Full credit and a huge thank you to [ra100](https://github.com/ra100), who created the original plugin and all of its skills. If you find them useful, please give the [original repository](https://github.com/ra100/blender-claude-plugin) a star.
+>
+> This fork adds automated [security scanning](.github/workflows/security.yml) on every push.
+
 Expert skills for Blender 5.x Python scripting (targeting 5.0 and 5.1). Provides complete API references, node/modifier/constraint catalogs, recipes, and debugging guides across 8 domains.
 
 ## Skills
@@ -22,8 +27,14 @@ Expert skills for Blender 5.x Python scripting (targeting 5.0 and 5.1). Provides
 Add the marketplace and install the plugin:
 
 ```bash
-claude plugin marketplace add ra100/blender-claude-plugin
+claude plugin marketplace add aspimLuis/blender-claude-plugin
 claude plugin install blender-skills@blender-claude-marketplace
+```
+
+The fork uses the same marketplace name as the original. If you already added the original, remove it first (this also uninstalls its plugin):
+
+```bash
+claude plugin marketplace remove blender-claude-marketplace
 ```
 
 Or from a local checkout:
