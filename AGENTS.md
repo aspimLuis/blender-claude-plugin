@@ -23,7 +23,7 @@ Skills target the **official Blender MCP Server** by Blender Lab — <https://ww
 Architecture:
 
 ```
-Claude Code ──MCP (stdio/http)──► blender-mcp ──TCP localhost:9876──► Blender Add-on (bpy)
+Claude Code ──► MCP (stdio/http) ──► blender-mcp ──TCP localhost:9876──► Blender Add-on (bpy)
 ```
 
 Public tools (use these names verbatim in skill content):

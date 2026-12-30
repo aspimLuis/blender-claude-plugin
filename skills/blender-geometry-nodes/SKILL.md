@@ -1,6 +1,9 @@
 ---
 name: blender-geometry-nodes
 description: Blender 5.x geometry nodes — procedural modeling, scattering, mesh/curve/volume ops, simulation zones, repeat zones, Bone Info, Font socket, UV nodes, volume grid nodes, and scripting node trees via Python (bpy). Includes 5.0 and 5.1 changes.
+compatibility: OpenCode V2, Pi, Claude Code, Codex
+metadata:
+   version: "1.3.0"
 ---
 
 # Blender Geometry Nodes Expert

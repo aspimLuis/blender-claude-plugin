@@ -1,6 +1,9 @@
 ---
 name: blender-animation-rigging
 description: Blender 5.x animation and rigging — keyframes, FCurves, layered actions, drivers, constraints, armatures, IK/FK, shape keys, NLA editor, and bone collections via Python (bpy). Includes 5.1 changes (Smooth Gaussian FCurve modifier, Apply to Basis, layered action performance).
+compatibility: OpenCode V2, Pi, Claude Code, Codex
+metadata:
+   version: "1.3.0"
 ---
 
 # Blender Animation & Rigging Expert

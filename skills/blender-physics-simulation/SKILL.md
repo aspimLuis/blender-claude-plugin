@@ -1,6 +1,9 @@
 ---
 name: blender-physics-simulation
 description: Blender 5.x physics simulations — rigid body, cloth, fluid/smoke/fire (Mantaflow), soft body, particles, force fields, collisions, and simulation baking/caching via Python (bpy).
+compatibility: OpenCode V2, Pi, Claude Code, Codex
+metadata:
+   version: "1.3.0"
 ---
 
 # Blender Physics & Simulation Expert

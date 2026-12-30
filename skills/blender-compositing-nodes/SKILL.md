@@ -1,6 +1,9 @@
 ---
 name: blender-compositing-nodes
 description: Blender 5.x compositor nodes — post-processing, color grading, denoising, keying, glare, depth of field, render pass separation, multi-layer EXR output, and scripting compositing pipelines via Python (bpy). Includes 5.1 changes (Sequencer Strip Info, Mask to SDF, Mix node alpha improvements).
+compatibility: OpenCode V2, Pi, Claude Code, Codex
+metadata:
+   version: "1.3.0"
 ---
 
 # Blender Compositing Nodes Expert
